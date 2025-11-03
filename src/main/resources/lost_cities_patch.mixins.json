@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.lapis256.lost_cities_patch.mixin",
+  "refmap": "lost_cities_patch.refmap.json",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "MixinForgeEventHandlers"
+  ],
+  "client": [
+  ],
+  "server": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
